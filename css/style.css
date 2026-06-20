@@ -1,29 +1,37 @@
 @charset "utf-8";
-body{
+
+body {
   background-color: black;
 }
-p{
+
+p {
   color: white;
 }
-.container{
+
+.container {
   display: flex;
 }
-.container img{
+
+.container img {
   height: 100vh;
   width: 33.3%;
   object-fit: cover;
 
 }
-.main-title{
+
+.main-title {
   font-size: 85px;
 }
-.info{
+
+.info {
   text-align: center;
 }
-.gallery p{
+
+.gallery p {
   text-align: center;
 }
-.section{
+
+.section {
   text-decoration: underline;
   font-size: 42px;
   text-align: center;
@@ -33,31 +41,34 @@ p{
 /* floゾーン */
 .flo1,
 .flo3,
-.flo5{
+.flo5 {
   display: block;
   margin-left: 50%;
-  /* transform: translateX(-100%); */
+  transform: translateX(-100%);
 }
+
 .flo2,
 .flo4,
-.flo6{
+.flo6 {
   display: block;
   margin-left: 50%;
 }
-.gallery img{
+
+.gallery img {
   margin-bottom: 50px;
 }
 
 
 
 /* アクセスエリア */
-.access p{
+.access p {
   text-align: center;
   margin: 0;
   line-height: 1.5;
   margin-top: 20px;
 }
-.access{
+
+.access {
   height: 100vh;
   width: auto;
   background-image: url("../img/Mask\ group.png");
@@ -69,12 +80,13 @@ p{
   transform: translateY(50px);
   transition: 1.5s;
 }
-.access.show{
+
+.access.show {
   opacity: 1;
   transform: translateY(0);
 }
 
-.btn1{
+.btn1 {
   display: block;
   margin: 0 auto;
   height: 50px;
@@ -85,7 +97,8 @@ p{
   cursor: pointer;
   margin-top: 30px;
 }
-.btn1:hover{
+
+.btn1:hover {
   opacity: 0.7;
   transition: 0.5s;
 }
@@ -93,7 +106,7 @@ p{
 
 
 /* トップ戻るボタン */
-.page-top{
+.page-top {
   width: 80px;
   height: 80px;
   border-radius: 50%;
@@ -112,23 +125,24 @@ p{
   visibility: hidden;
   transition: 0.5s;
 }
-.page-top img{
+
+.page-top img {
   height: 20px;
   width: 30px;
 }
 
-.page-top.show{
+.page-top.show {
   opacity: 1;
   visibility: visible;
 }
 
-.page-top:hover{
+.page-top:hover {
   opacity: .6;
 }
 
 
 /* ヘッダー */
-footer{
+footer {
   border-top: 1px solid white;
   margin-top: 200px;
   display: flex;
@@ -137,27 +151,33 @@ footer{
   padding: 80px 20px;
   font-size: 10px;
 }
-.sns{
+
+.sns {
   margin-top: 30px;
 }
-.sns a{
+
+.sns a {
   margin-right: 10px;
   text-decoration: none;
   color: white;
 }
-.right-area{
+
+.right-area {
   display: flex;
 }
-.right-area li a{
+
+.right-area li a {
   text-decoration: none;
   color: white;
 }
-.right-area li{
+
+.right-area li {
   color: white;
   list-style: none;
   margin-left: 10px;
 }
-.btn2{
+
+.btn2 {
   display: block;
   margin: 0 auto;
   width: 400px;
@@ -176,18 +196,20 @@ footer{
   margin-bottom: 30px;
 }
 
-.btn2:hover{
+.btn2:hover {
   opacity: .7;
 }
-.btn2:hover::before{
+
+.btn2:hover::before {
   right: -80px;
 }
-.btn2:hover::after{
+
+.btn2:hover::after {
   right: -80px;
 }
 
 /* ボタンの矢印（むずすぎ） */
-.btn2::before{
+.btn2::before {
   content: "";
   width: 120px;
   height: 1px;
@@ -201,7 +223,7 @@ footer{
   transition: .3s;
 }
 
-.btn2::after{
+.btn2::after {
   content: "";
 
   width: 10px;
@@ -218,19 +240,25 @@ footer{
   transition: .3s;
 }
 
-@media(max-width: 768px){
+@media(max-width: 768px) {
 
-.flo1,
-.flo2,
-.flo3,
-.flo4,
-.flo5,
-.flo6{
-  display: inline-block;
-  margin: 0 auto;
-  width: 100%;
-  margin: 0 5px 0;
-  max-height: 600px;
-  object-fit: cover;
-}
+  .flo1,
+  .flo2,
+  .flo3,
+  .flo4,
+  .flo5,
+  .flo6 {
+    display: inline-block;
+    margin: 0 auto;
+    width: 100%;
+    margin: 0 5px 0;
+    max-height: 600px;
+    object-fit: cover;
+  }
+
+  .flo1,
+  .flo3,
+  .flo5 {
+    transform: none;
+    }
 }

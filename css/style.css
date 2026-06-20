@@ -36,7 +36,7 @@ p{
 .flo5{
   display: block;
   margin-left: 50%;
-  transform: translateX(-100%);
+  /* transform: translateX(-100%); */
 }
 .flo2,
 .flo4,
@@ -49,6 +49,8 @@ p{
 }
 
 
+
+/* アクセスエリア */
 .access p{
   text-align: center;
   margin: 0;
@@ -118,6 +120,10 @@ p{
 .page-top.show{
   opacity: 1;
   visibility: visible;
+}
+
+.page-top:hover{
+  opacity: .6;
 }
 
 
@@ -210,4 +216,21 @@ footer{
 
   transform: translateY(-50%) rotate(45deg);
   transition: .3s;
+}
+
+@media(max-width: 768px){
+
+.flo1,
+.flo2,
+.flo3,
+.flo4,
+.flo5,
+.flo6{
+  display: inline-block;
+  margin: 0 auto;
+  width: 100%;
+  margin: 0 5px 0;
+  max-height: 600px;
+  object-fit: cover;
+}
 }
